@@ -1,0 +1,9 @@
+node_modules/
+client/dist/
+.env
+data/
+media/*
+!media/.gitkeep
+*.log
+.DS_Store
+test-results/
