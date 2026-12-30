@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="720" viewBox="0 0 1500 720">
+<defs>
+<linearGradient id="sky" x2="0.5" y2="1"><stop stop-color="#101c20"/><stop offset=".48" stop-color="#345552"/><stop offset="1" stop-color="#bdbea0"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#e7e8be" stop-opacity=".5"/><stop offset="1" stop-color="#b6c5a5" stop-opacity="0"/></radialGradient>
+<linearGradient id="moon" x1=".2" y1="0" x2=".85" y2="1"><stop stop-color="#ece9ca"/><stop offset=".45" stop-color="#a3b5a0"/><stop offset="1" stop-color="#375957"/></linearGradient>
+<linearGradient id="fade" x2="1" y2="0"><stop stop-color="#101719"/><stop offset=".48" stop-color="#101719" stop-opacity=".35"/><stop offset="1" stop-color="#101719" stop-opacity="0"/></linearGradient>
+<filter id="texture"><feTurbulence baseFrequency=".8" numOctaves="3" seed="8"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".055"/></feComponentTransfer><feBlend in="SourceGraphic" mode="soft-light"/></filter>
+</defs>
+<path fill="url(#sky)" d="M0 0h1500v720H0z"/>
+<ellipse cx="1070" cy="290" rx="470" ry="420" fill="url(#glow)"/>
+<g fill="#d0d4be" opacity=".55"><circle cx="100" cy="87" r="1"/><circle cx="745" cy="93" r="1.2"/><circle cx="1320" cy="117" r="1.1"/><circle cx="1252" cy="62" r=".8"/><circle cx="679" cy="187" r=".8"/><circle cx="1192" cy="169" r="1"/><circle cx="1401" cy="249" r="1"/><circle cx="926" cy="62" r=".8"/><circle cx="866" cy="146" r=".9"/><circle cx="1480" cy="76" r="1"/></g>
+<circle cx="1100" cy="277" r="169" fill="url(#moon)"/>
+<path d="M935 245c95 38 233 11 305-42M933 297c112 26 246-5 329-48M952 355c109 4 227-28 310-65" fill="none" stroke="#d6d9bc" stroke-width="3" opacity=".1"/>
+<path d="m0 519 162-80 115 25 134-90 101 70 145-26 124 76 122-22 126 67 117-88 71 35 123-54 160 72v216H0z" fill="#52675d"/>
+<path d="m0 603 204-133 120 48 190-47 152 70 141-27 145 69 165-78 198 61 185-97v251H0z" fill="#2c4844"/>
+<path d="m0 639 132-42 267 37 119-52 218 21 194 44 147-29 193-23 230 46v79H0z" fill="#182f2e"/>
+<path d="m0 699 281-45 198 35 254-44 160 19 225-12 149 16 233-29v81H0z" fill="#102122"/>
+<path d="M0 0h1500v720H0z" fill="url(#fade)"/>
+<path d="M0 0h1500v720H0z" filter="url(#texture)" opacity=".5"/>
+</svg>
