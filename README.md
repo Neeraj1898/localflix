@@ -265,4 +265,4 @@ This part requires your physical devices and Wi-Fi. Automated tests cannot verif
 
 ## Sources
 
-Implementation references: [Vite setup](https://vite.dev/guide/), [Express API](https://expressjs.com/en/5x/api.html), [HTTP ranges](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Range_requests), [HTML video](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/video), [WebVTT](https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API/Web_Video_Text_Tracks_Format), [FFmpeg](https://ffmpeg.org/documentation.html).
+Implementation references: [Vite setup](https://vite.dev/guide/), [Express API](https://expressjs.com/en/5x/api.html), [HTTP ranges](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Range_requests), [HTML video](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/video), [WebVTT](https://developer.mozilla.org/en-US/docs/Web/API/WebVTT_API/Web_Video_Text_Tracks_Format), [FFmpeg](https://ffmpeg.org/documentation.html)..
